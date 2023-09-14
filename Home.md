@@ -1,1 +1,1 @@
-You can find our Wiki here: [Wiki](https://hz-b.github.io/RAY-X/)
+You can find our Wiki here: [Wiki](https://hz-b.github.io/rayx/)
